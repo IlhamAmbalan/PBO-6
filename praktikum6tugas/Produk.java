@@ -32,7 +32,7 @@ class Buku extends Produk {
 
     @Override
     public double hitungDiskon() {
-        return harga * 0.5;
+        return harga * 0.05;
     }
 }
 
@@ -57,4 +57,5 @@ class Pakaian extends Produk {
         return harga * 0.20;
     }
 }
+
 
