@@ -26,12 +26,13 @@ public class MainProduk {
         elektronik.hargaNormal();
         
         System.out.println("\nHarga Setelah Diskon:");
-        System.out.println("This product " + buku.nama + " got Discount and for Total : Rp" + (buku.harga - buku.hitungDiskon()));
-        System.out.println("This product " + pakaian.nama + " got Discount and for Total : Rp" + (pakaian.harga - pakaian.hitungDiskon()));
-        System.out.println("This product " + elektronik.nama + " got Discount and for Total : Rp" + (elektronik.harga - elektronik.hitungDiskon()));
+        System.out.println("Harga produk " + buku.nama + " setelah diskon : Rp" + (buku.harga - buku.hitungDiskon()));
+        System.out.println("Harga produk " + pakaian.nama + " setelah diskon : Rp" + (pakaian.harga - pakaian.hitungDiskon()));
+        System.out.println("Harga produk " + elektronik.nama + " setelah diskon : Rp" + (elektronik.harga - elektronik.hitungDiskon()));
         
         double total = keranjangbelanja.hitungTotal();
         System.out.println("\nTotal Harga Semua Produk : Rp" + total);
     }   
+
 
 }
